@@ -1,3 +1,5 @@
 [Workshop 1](https://github.com/deepanjali19/Data_Structures_and_Algorithms/wiki/Lab-1)
 
 [Workshop 2](https://github.com/deepanjali19/Data_Structures_and_Algorithms/wiki/Workshop-2)
+
+[Workshop 3](https://github.com/deepanjali19/Data_Structures_and_Algorithms/wiki/Workshop-3)
