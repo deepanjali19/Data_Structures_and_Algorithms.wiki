@@ -4,4 +4,4 @@
 
 [Workshop 3](https://github.com/deepanjali19/Data_Structures_and_Algorithms/wiki/Workshop-3)
 
-[Workshop 5]()
+[Workshop 5](https://github.com/deepanjali19/Data_Structures_and_Algorithms/wiki/Workshop-5)
